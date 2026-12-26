@@ -1,0 +1,20 @@
+json
+{
+	"schemaVersion": 1,
+	"id": "seelenwaffe",
+	"version": "${version}",
+	"name": "Seelenwaffe",
+	"description": "Duskblade: Netherite-Schwert mit Schatten- und Blutfaehigkeiten.",
+	"authors": ["Michael"],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["de.seelen.mod.SeelenMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=26.4 <26.5",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
