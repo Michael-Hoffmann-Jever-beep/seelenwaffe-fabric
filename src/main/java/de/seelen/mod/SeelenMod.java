@@ -1,4 +1,3 @@
-java
 package de.seelen.mod;
 
 import net.fabricmc.api.ModInitializer;
@@ -261,3 +260,4 @@ public class SeelenMod implements ModInitializer {
 		l.playSound((Player) null, pos.x, pos.y, pos.z, event, SoundSource.PLAYERS, volume, pitch);
 	}
 }
+
