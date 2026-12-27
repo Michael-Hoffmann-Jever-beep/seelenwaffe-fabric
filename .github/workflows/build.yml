@@ -1,4 +1,3 @@
-yaml
 name: Mod bauen
 
 on:
@@ -32,3 +31,4 @@ jobs:
           path: |
             build/libs/*.jar
             !build/libs/*-sources.jar
+
